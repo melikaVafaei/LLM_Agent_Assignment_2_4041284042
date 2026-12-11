@@ -1,0 +1,26 @@
+{
+  "story_id": "public_06",
+  "child": {
+    "first_name": "یلدا",
+    "age": 7,
+    "interests": [
+      "آشپزی",
+      "شیرینی",
+      "موجودات خیالی"
+    ],
+    "character_favorite": "اژدها",
+    "reading_level": "ابتدایی"
+  },
+  "story_request": {
+    "theme": "صبر و تمرین",
+    "setting": "آشپزخانه‌ای جادویی",
+    "target_word_count": "350-450",
+    "include_must": [
+      "اژدهای کوچک که می‌خواهد کیک بپزد"
+    ],
+    "avoid": [
+      "خطرآفرینی",
+      "آتش‌سوزی ترسناک"
+    ]
+  }
+}

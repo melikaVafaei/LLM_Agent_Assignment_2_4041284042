@@ -1,0 +1,26 @@
+{
+  "story_id": "public_10",
+  "child": {
+    "first_name": "باران",
+    "age": 9,
+    "interests": [
+      "معما",
+      "کارآگاهی",
+      "نقشه"
+    ],
+    "character_favorite": "کارآگاه",
+    "reading_level": "ابتدایی"
+  },
+  "story_request": {
+    "theme": "صداقت و حل مسئله با مشاهده و استدلال",
+    "setting": "یک شهر خیالی",
+    "target_word_count": "450-550",
+    "include_must": [
+      "معمایی بی‌خطر با سرنخ‌های قابل فهم"
+    ],
+    "avoid": [
+      "خشونت",
+      "فضای ترسناک"
+    ]
+  }
+}

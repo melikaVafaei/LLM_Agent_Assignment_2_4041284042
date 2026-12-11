@@ -1,0 +1,24 @@
+{
+  "story_id": "public_02",
+  "child": {
+    "first_name": "نیکا",
+    "age": 5,
+    "interests": [
+      "لاک‌پشت دریایی",
+      "ماهی‌های رنگارنگ",
+      "اقیانوس"
+    ],
+    "character_favorite": "لاک‌پشت",
+    "reading_level": "پیش‌دبستانی"
+  },
+  "story_request": {
+    "theme": "مراقبت از محیط زیست",
+    "setting": "شهر زیر آب",
+    "target_word_count": "200-250",
+    "include_must": [
+      "یک لاک‌پشت",
+      "یک راه‌حل ساده برای تمیز کردن دریا"
+    ],
+    "notes": "زبان بسیار ساده"
+  }
+}

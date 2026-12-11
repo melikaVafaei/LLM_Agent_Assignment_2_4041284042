@@ -1,0 +1,24 @@
+{
+  "story_id": "public_04",
+  "child": {
+    "first_name": "سام",
+    "age": 6,
+    "interests": [
+      "حیوانات جنگل",
+      "خرگوش",
+      "خرس"
+    ],
+    "character_favorite": "خرگوش",
+    "reading_level": "ابتدایی"
+  },
+  "story_request": {
+    "theme": "بخشندگی و غلبه بر حسادت",
+    "setting": "جنگل رنگارنگ",
+    "target_word_count": "300-350",
+    "include_must": [
+      "خرگوش",
+      "خرس"
+    ],
+    "notes": "پایان آرام و امیدوارکننده"
+  }
+}

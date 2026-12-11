@@ -1,0 +1,24 @@
+{
+  "story_id": "public_05",
+  "child": {
+    "first_name": "کیان",
+    "age": 8,
+    "interests": [
+      "فوتبال",
+      "ورزش گروهی"
+    ],
+    "character_favorite": "فوتبالیست",
+    "reading_level": "ابتدایی"
+  },
+  "story_request": {
+    "theme": "همکاری، پذیرش تفاوت‌ها و باخت منصفانه",
+    "setting": "مسابقه فوتبال مدرسه",
+    "target_word_count": "400-500",
+    "include_must": [
+      "تیمی با توانایی‌های متفاوت"
+    ],
+    "avoid": [
+      "تحقیر بازنده"
+    ]
+  }
+}

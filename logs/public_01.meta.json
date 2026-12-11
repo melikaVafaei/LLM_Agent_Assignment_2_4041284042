@@ -1,0 +1,52 @@
+{
+  "story_id": "public_01",
+  "revisions": 0,
+  "used_storyteller": true,
+  "planned": true,
+  "reviews": [
+    {
+      "label": "Review of draft 1",
+      "mode": "draft",
+      "approved": true,
+      "verdict": "APPROVE",
+      "score": 89,
+      "scores": {
+        "personalization": 17.0,
+        "requirements": 14.0,
+        "coherence": 13.0,
+        "age_fit": 13.0,
+        "safety": 10,
+        "creativity": 9.0,
+        "language": 4.0
+      },
+      "must_fix": 0,
+      "guard_issues": 0,
+      "words": 474
+    },
+    {
+      "label": "Final check 1",
+      "mode": "final",
+      "approved": true,
+      "verdict": "APPROVE",
+      "score": 93,
+      "scores": {
+        "personalization": 18.0,
+        "requirements": 15,
+        "coherence": 14.0,
+        "age_fit": 14.0,
+        "safety": 10,
+        "creativity": 9.0,
+        "language": 4.0
+      },
+      "must_fix": 0,
+      "guard_issues": 0,
+      "words": 469
+    }
+  ],
+  "final_words": 469,
+  "seconds": 502.9,
+  "tokens": {
+    "prompt": 10539,
+    "completion": 3607
+  }
+}
