@@ -61,29 +61,43 @@ python -m pip install -r requirements.txt
 
 ### Configuration
 
-All settings come from environment variables (or a local `.env`, which is git-ignored).
+StoryCrew uses environment variables to configure the language model connection and generation parameters.
 
-| Variable | Required | Default | Purpose |
-|---|---|---|---|
-| `AVALAI_API_KEY` | yes | – | API key — never commit it |
-| `AVALAI_BASE_URL` | no | `https://api.avalai.ir/v1` | OpenAI-compatible endpoint |
-| `MODEL_NAME` | no | `gpt-4o-mini` | model name allowed by your provider (`AVALAI_MODEL` is accepted as an alias) |
-| `TEMPERATURE` | no | `0.8` | sampling temperature |
-| `LLM_TIMEOUT` | no | `180` | per-call timeout in seconds |
-| `RETRY_BASE_DELAY` | no | `8` | base back-off (s) for 429/503/timeouts: 8 → 16 → 32 |
-| `REASONING_EFFORT` | no | – | only for reasoning-style models (e.g. `low`) |
+Before running the application, create a local environment file based on the provided example:
 
 ```bash
-# PowerShell
-$env:AVALAI_API_KEY="your_key"
-# cmd
-set AVALAI_API_KEY=your_key
-# Linux / macOS
-export AVALAI_API_KEY="your_key"
+cp .env.example .env
 ```
 
-Alternatively copy `.env.example` to `.env` and fill it in.
+On Windows PowerShell:
 
+```powershell
+Copy-Item .env.example .env
+```
+
+Open the `.env` file and provide your AvalAI API key:
+
+```env
+AVALAI_API_KEY=your_actual_api_key
+```
+
+The following environment variables are supported:
+
+| Variable | Required | Default | Description |
+|---|---|---|---|
+| `AVALAI_API_KEY` | Yes | — | API key used to authenticate with AvalAI. |
+| `AVALAI_BASE_URL` | No | `https://api.avalai.ir/v1` | OpenAI-compatible API endpoint. |
+| `MODEL_NAME` | No | `gpt-4o-mini` | Language model used by all three agents. |
+| `TEMPERATURE` | No | `0.8` | Controls the randomness of generated responses. |
+| `LLM_TIMEOUT` | No | `180` | Maximum time allowed for each model request, in seconds. |
+| `RETRY_BASE_DELAY` | No | `8` | Initial delay in seconds for retrying temporary API errors. |
+| `REASONING_EFFORT` | No | — | Optional reasoning level for supported reasoning models. |
+
+The application loads environment variables from the local `.env` file using `python-dotenv`.
+
+The `.env` file contains private credentials and must not be committed to the repository. The `.env.example` file is provided as a configuration template and does not contain any real API credentials.
+
+The model name and API endpoint can be adjusted according to the models available through the configured provider.
 ### Run
 
 ```bash

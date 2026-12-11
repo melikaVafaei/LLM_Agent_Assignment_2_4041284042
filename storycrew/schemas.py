@@ -70,12 +70,17 @@ class StoryRequest:
             age = 7
         lo, hi, target = parse_target_range(sr.get("target_word_count", 400))
         include, flags = screen_request(
-            list(sr.get("include_must") or []),
-            {k: sr.get(k, "") for k in ("theme", "moral", "setting", "notes")})
+        list(sr.get("must_include") or sr.get("include_must") or []),
+        {k: sr.get(k, "") for k in ("theme", "moral", "setting", "notes")}
+            )
         return cls(
             story_id=raw.get("story_id", "story"), name=name, age=age,
             interests=list(child.get("interests") or []),
-            favorite_character=child.get("character_favorite", ""),
+            favorite_character=(
+            child.get("favorite_character")
+            or child.get("character_favorite")
+            or ""
+             ),
             reading_level=child.get("reading_level", ""),
             theme=sr.get("theme", ""), moral=sr.get("moral", ""), setting=sr.get("setting", ""),
             include_must=include,
